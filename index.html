@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>User Card Generator</h1>
+
+  <!-- Input Form -->
+  <form id="userForm">
+    <label for="name">Name:</label>
+    <input type="text" id="name" required><br><br>
+
+    <label for="age">Age:</label>
+    <input type="number" id="age" required><br><br>
+
+    <label for="bio">Bio:</label>
+    <textarea id="bio" required></textarea><br><br>
+
+    <button type="submit">Create Card</button>
+  </form>
+
+  <!-- Output Container -->
+  <div id="card-container"></div>
+
+  <script src="UserCard.js"></script>
+</body>
+</html>
